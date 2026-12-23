@@ -1,0 +1,17 @@
+# REQ-C2-01 / ADR-03 : Gemma-2-2B adapté par QLoRA (adaptateur fusionné, GGUF Q4_K_M) servi par Ollama.
+# Création : docker compose exec ollama ollama create support-gemma2 -f /models/Modelfile.support-gemma2
+# Puis : OLLAMA_MODEL=support-gemma2 (voir docs/finetuning.md)
+FROM /models/support-gemma2.Q4_K_M.gguf
+
+TEMPLATE """<start_of_turn>user
+{{ if .System }}{{ .System }}
+{{ end }}{{ .Prompt }}<end_of_turn>
+<start_of_turn>model
+{{ .Response }}<end_of_turn>
+"""
+
+PARAMETER stop "<start_of_turn>"
+PARAMETER stop "<end_of_turn>"
+PARAMETER temperature 0.2
+PARAMETER num_ctx 2048
+PARAMETER num_predict 200

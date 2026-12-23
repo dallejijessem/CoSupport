@@ -1,0 +1,102 @@
+# Configuration centrale du projet (lue par src/common/config.py)
+# Chaque section cite les exigences couvertes (docs/02_exigences.md).
+
+seed: 42
+
+paths:
+  data_dir: data
+  models_dir: models
+  reports_dir: reports
+  classifier_dir: models/classifier          # REQ-C1-01
+  index_dir: models/index                    # REQ-C2-02
+  hf_cache: models/hf_cache
+
+# Base de données : surchargée par la variable d'environnement DATABASE_URL
+database:
+  url: postgresql+psycopg2://triage:triage@localhost:5432/triage
+
+# Données synthétiques (HYPOTHÈSE Q1/Q2 : jeu synthétique FR, graine fixe)
+data:
+  n_historical: 6000
+  history_days: 90
+  stream_hours: 8
+  stream_base_rate_per_hour: 60
+  spike_topic: vpn_panne_globale
+  spike_start_hour: 5.0
+  spike_peak_multiplier: 8
+
+labels:
+  categories: [facturation, reseau, compte_acces, applicatif, materiel]
+  urgencies: [basse, moyenne, haute, critique]
+  sentiments: [neutre, insatisfait, frustre]
+
+# REQ-C1-03 : table catégorie -> équipe (HYPOTHÈSE Q8 : 5 équipes fictives)
+teams:
+  facturation: {name: "Billing Team", capacity: 25}
+  reseau: {name: "Network & Infra Team", capacity: 25}
+  compte_acces: {name: "Identity & Access Team", capacity: 25}
+  applicatif: {name: "Applications Team", capacity: 25}
+  materiel: {name: "Hardware Support Team", capacity: 25}
+
+# REQ-C1-01 / REQ-C1-02
+classifier:
+  base_model: camembert-base
+  max_len: 128
+  epochs: 3
+  batch_size: 16
+  lr: 3.0e-5
+  max_train_samples: 10000
+  retrain_epochs: 1              # ré-entraînement Airflow (CPU) plus court
+  retrain_max_samples: 2000       # ~8,5 min CPU (mesuré)
+  confidence_threshold: 0.60     # sous ce seuil -> file de revue humaine
+
+# REQ-C1-04 : priorité = w_u*U + w_s*S + w_c*Charge  (toutes normalisées dans [0,1])
+priority:
+  w_urgency: 0.5
+  w_sentiment: 0.2
+  w_load: 0.3
+  urgency_scores: {basse: 0.0, moyenne: 0.33, haute: 0.66, critique: 1.0}
+  sentiment_scores: {neutre: 0.0, insatisfait: 0.5, frustre: 1.0}
+
+embeddings:
+  model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+
+# REQ-C2-*
+rag:
+  top_k: 4
+  llm_backend: ollama
+  ollama_url: http://localhost:11434     # surchargé par OLLAMA_URL
+  ollama_model: gemma2:2b                # surchargé par OLLAMA_MODEL (ex. adaptateur QLoRA : support-gemma2)
+  max_new_tokens: 200
+  temperature: 0.2
+  ollama_timeout_s: 180            # au-delà : repli extractif explicite
+  # HYPOTHÈSE Q7 : coût estimé avec un tarif de référence configurable (€ / 1000 tokens)
+  price_per_1k_input_tokens_eur: 0.00015
+  price_per_1k_output_tokens_eur: 0.0006
+  grounding_threshold: 0.55       # phrase "soutenue" si cos(phrase, passage cité) >= seuil
+  ungrounded_threshold: 0.5       # réponse non ancrée si part de phrases soutenues < seuil
+  faq_gap:
+    kb_similarity_threshold: 0.55   # question mal couverte si max cos avec la KB < seuil
+    min_cluster_size: 5             # récurrence minimale
+
+# REQ-C3-*
+anomaly:
+  window_minutes: 30
+  step_minutes: 5
+  baseline_hours: 3
+  zscore_threshold: 3.5
+  min_window_count: 6
+  hdbscan_min_cluster_size: 4
+  hdbscan_min_samples: 3
+  novelty_threshold: 0.20        # cluster émergent si (1 - cos max avec 200 centroïdes historiques) >= seuil
+  ticket_novelty_min: 0.15       # 1er étage : seuls les tickets éloignés des sujets connus sont regroupés
+  cluster_min_cohesion: 0.85     # cluster serré : cos moyen au centre >= seuil
+  cooldown_minutes: 60
+  rearm_factor: 1.5
+  drift_alert_threshold: 0.3     # score de dérive vocabulaire -> alerte incident (REQ-C3-03)
+
+# REQ-D-01 / LIV-03
+drift:
+  share_drifted_threshold: 0.3
+  n_components: 20
+  reference_size: 1500

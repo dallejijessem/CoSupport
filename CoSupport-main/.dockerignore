@@ -1,0 +1,11 @@
+.git
+models
+data
+reports
+notebooks
+airflow
+grafana
+docs
+**/__pycache__
+.pytest_cache
+*.log

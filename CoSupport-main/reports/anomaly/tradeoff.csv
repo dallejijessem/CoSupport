@@ -1,0 +1,21 @@
+config,alertes_demo,FP_demo,delai_demo_min,premier_signal,pct_volume_final_a_detection,pct_debit_max_a_detection,FP_calme_16h,FP_par_heure_calme,FP_pic_303,delai_pic_303_min
+volume z>=2.0,6,3,75.0,volume_categorie,20.7,50.0,4,0.25,3,81.0
+volume z>=2.5,3,1,80.0,volume_categorie,29.3,71.4,0,0.0,2,81.0
+volume z>=3.0,2,0,80.0,volume_categorie,29.3,71.4,0,0.0,1,86.0
+volume z>=3.5,2,0,80.0,volume_categorie,29.3,71.4,0,0.0,0,86.0
+volume z>=4.0,2,0,80.0,volume_categorie,29.3,71.4,0,0.0,0,86.0
+volume z>=5.0,1,0,80.0,volume_categorie,29.3,71.4,0,0.0,0,86.0
+cluster mcs=4 nouv>=0.18,3,0,30.0,cluster_emergent,4.3,14.3,0,0.0,0,66.0
+cluster mcs=4 nouv>=0.2,3,0,30.0,cluster_emergent,4.3,14.3,0,0.0,0,66.0
+cluster mcs=4 nouv>=0.25,2,0,50.0,cluster_emergent,7.6,21.4,0,0.0,0,66.0
+cluster mcs=5 nouv>=0.2,3,0,30.0,cluster_emergent,4.3,14.3,0,0.0,0,66.0
+derive >=0.2,3,0,75.0,derive_vocabulaire,20.7,50.0,3,0.188,1,81.0
+derive >=0.25,3,0,75.0,derive_vocabulaire,20.7,50.0,0,0.0,0,86.0
+derive >=0.3,2,0,80.0,derive_vocabulaire,29.3,71.4,0,0.0,0,86.0
+derive >=0.4,2,0,85.0,derive_vocabulaire,33.7,82.1,0,0.0,0,86.0
+"combine z>=2.0 + cluster(4, 0.20) + derive>=0.3",11,3,30.0,cluster_emergent,4.3,14.3,4,0.25,3,66.0
+"combine z>=2.5 + cluster(4, 0.20) + derive>=0.3",8,1,30.0,cluster_emergent,4.3,14.3,0,0.0,2,66.0
+"combine z>=3.0 + cluster(4, 0.20) + derive>=0.3",7,0,30.0,cluster_emergent,4.3,14.3,0,0.0,1,66.0
+"combine z>=3.5 + cluster(4, 0.20) + derive>=0.3",7,0,30.0,cluster_emergent,4.3,14.3,0,0.0,0,66.0
+"combine z>=4.0 + cluster(4, 0.20) + derive>=0.3",7,0,30.0,cluster_emergent,4.3,14.3,0,0.0,0,66.0
+"combine z>=5.0 + cluster(4, 0.20) + derive>=0.3",6,0,30.0,cluster_emergent,4.3,14.3,0,0.0,0,66.0

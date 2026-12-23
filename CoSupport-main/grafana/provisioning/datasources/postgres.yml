@@ -1,0 +1,15 @@
+apiVersion: 1
+datasources:
+  - name: TriagePostgres
+    uid: triage-pg
+    type: grafana-postgresql-datasource
+    url: postgres:5432
+    user: triage
+    isDefault: true
+    jsonData:
+      database: triage
+      sslmode: disable
+      postgresVersion: 1600
+      timescaledb: false
+    secureJsonData:
+      password: triage

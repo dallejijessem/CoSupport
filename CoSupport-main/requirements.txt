@@ -1,0 +1,23 @@
+# Dépendances applicatives (API, interface, entraînement, monitoring). torch est installé à part (CPU en conteneur, CUDA en local).
+transformers==4.46.3
+sentence-transformers==3.3.1
+sentencepiece
+protobuf
+accelerate==1.2.1
+faiss-cpu==1.9.0
+scikit-learn==1.5.2
+numpy<2
+pandas==2.2.3
+pyarrow<18
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+fastapi==0.115.6
+uvicorn==0.32.1
+streamlit==1.41.1
+evidently==0.4.40
+pyyaml
+requests
+httpx
+matplotlib
+plotly
+pytest

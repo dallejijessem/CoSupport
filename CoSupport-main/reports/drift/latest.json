@@ -1,0 +1,128 @@
+{
+  "timestamp": "20261216_021704",
+  "usage": "maintenance",
+  "reference": "échantillon de 1500 tickets historiques (graine fixe)",
+  "current": "tickets entrants du 2026-11-24 15:58 au 2026-12-01 15:58 (temps simulé)",
+  "drift_score": 0.45,
+  "drift_detected": true,
+  "threshold": 0.3,
+  "triggered_retrain": true,
+  "drift_details": {
+    "n_ref": 1500,
+    "n_cur": 582,
+    "n_components": 20,
+    "n_drifted": 9,
+    "stattest": "ks (p<0.05)",
+    "threshold": 0.3,
+    "columns": {
+      "acp_01": {
+        "p_value": 0.01584,
+        "derive": true
+      },
+      "acp_02": {
+        "p_value": 0.0,
+        "derive": true
+      },
+      "acp_03": {
+        "p_value": 0.00184,
+        "derive": true
+      },
+      "acp_04": {
+        "p_value": 0.37443,
+        "derive": false
+      },
+      "acp_05": {
+        "p_value": 0.6229,
+        "derive": false
+      },
+      "acp_06": {
+        "p_value": 0.0,
+        "derive": true
+      },
+      "acp_07": {
+        "p_value": 0.13459,
+        "derive": false
+      },
+      "acp_08": {
+        "p_value": 1e-05,
+        "derive": true
+      },
+      "acp_09": {
+        "p_value": 0.01448,
+        "derive": true
+      },
+      "acp_10": {
+        "p_value": 0.40479,
+        "derive": false
+      },
+      "acp_11": {
+        "p_value": 0.25474,
+        "derive": false
+      },
+      "acp_12": {
+        "p_value": 0.47355,
+        "derive": false
+      },
+      "acp_13": {
+        "p_value": 0.2733,
+        "derive": false
+      },
+      "acp_14": {
+        "p_value": 0.00465,
+        "derive": true
+      },
+      "acp_15": {
+        "p_value": 0.60187,
+        "derive": false
+      },
+      "acp_16": {
+        "p_value": 0.46924,
+        "derive": false
+      },
+      "acp_17": {
+        "p_value": 0.54647,
+        "derive": false
+      },
+      "acp_18": {
+        "p_value": 0.00063,
+        "derive": true
+      },
+      "acp_19": {
+        "p_value": 0.02421,
+        "derive": true
+      },
+      "acp_20": {
+        "p_value": 0.77317,
+        "derive": false
+      }
+    }
+  },
+  "format_metrics": {
+    "reference": {
+      "n": 1500,
+      "longueur_moyenne_caracteres": 120.5,
+      "longueur_mediane_caracteres": 119.0,
+      "longueur_moyenne_mots": 19.2,
+      "longueur_mediane_mots": 19.0,
+      "part_vide_ou_court": 0.0,
+      "part_sujet_manquant": 0.0,
+      "part_identifiant_present": 0.08,
+      "part_francais": 1.0,
+      "part_majuscules_ponctuation": 0.0573
+    },
+    "current": {
+      "n": 582,
+      "longueur_moyenne_caracteres": 124.3,
+      "longueur_mediane_caracteres": 126.0,
+      "longueur_moyenne_mots": 19.6,
+      "longueur_mediane_mots": 20.0,
+      "part_vide_ou_court": 0.0069,
+      "part_sujet_manquant": 0.0206,
+      "part_identifiant_present": 0.1237,
+      "part_francais": 0.9777,
+      "part_majuscules_ponctuation": 0.0567
+    }
+  },
+  "report_path": "reports/drift/drift_20261216_021704.html",
+  "evidently_report": true
+}

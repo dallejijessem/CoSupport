@@ -1,0 +1,20 @@
+# REQ-C2-01 / ADR-03 : Gemma-2-2B + adaptateur QLoRA (safetensors PEFT) chargé directement par Ollama.
+# Plus léger que la voie GGUF fusionnée (Modelfile.support-gemma2) : seul l'adaptateur (~80 Mo) est copié.
+# 1. Décompresser qlora_adapter.zip (sortie du notebook Colab) dans models/qlora_adapter/
+# 2. docker compose exec ollama ollama create support-gemma2 -f /models/Modelfile.support-gemma2-adapter
+# 3. OLLAMA_MODEL=support-gemma2 dans .env, puis docker compose up -d api
+FROM gemma2:2b
+ADAPTER /models/qlora_adapter
+
+TEMPLATE """<start_of_turn>user
+{{ if .System }}{{ .System }}
+{{ end }}{{ .Prompt }}<end_of_turn>
+<start_of_turn>model
+{{ .Response }}<end_of_turn>
+"""
+
+PARAMETER stop "<start_of_turn>"
+PARAMETER stop "<end_of_turn>"
+PARAMETER temperature 0.2
+PARAMETER num_ctx 2048
+PARAMETER num_predict 200

@@ -1,0 +1,9 @@
+{
+  "stream_start": "2026-12-01T08:00:00",
+  "spike_start": "2026-12-01T13:00:00",
+  "spike_topic": "vpn_panne_globale",
+  "spike_category": "reseau",
+  "spike_team": "Network & Infra Team",
+  "n_tickets": 578,
+  "n_spike": 92
+}

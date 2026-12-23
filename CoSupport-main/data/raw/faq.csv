@@ -1,0 +1,43 @@
+id,title,content,topic
+KB000,Double prélèvement : que faire ?,"Symptômes fréquents : j'ai été prélevé deux fois pour le même abonnement ce mois-ci; mon compte bancaire montre deux débits identiques pour la facture F-XXXXX; vous avez encaissé deux fois le paiement de mon abonnement.
+Solution : Le double prélèvement sur la facture concernée a été confirmé. Un remboursement du second débit a été lancé, il apparaîtra sous 5 à 7 jours ouvrés sur votre compte.",double_prelevement
+KB001,Facture introuvable : que faire ?,"Symptômes fréquents : je ne trouve pas ma facture du mois dernier dans mon espace client; la facture F-XXXXX n'apparaît pas dans l'onglet facturation; impossible de télécharger ma facture, la page est vide.
+Solution : Les factures sont disponibles dans Espace client > Facturation > Historique. Si une facture manque, elle peut être renvoyée par e-mail depuis le bouton « Renvoyer ».",facture_introuvable
+KB002,Demande de remboursement : que faire ?,"Symptômes fréquents : je souhaite être remboursé suite à la résiliation de mon abonnement; j'attends toujours le remboursement promis il y a trois semaines; comment obtenir le remboursement de la commande CMD-XXXXXX ?.
+Solution : La demande de remboursement a été enregistrée. Le délai de traitement est de 10 jours ouvrés après validation par le service facturation.",remboursement
+KB004,Montant de facture incorrect : que faire ?,"Symptômes fréquents : le montant de ma facture F-XXXXX ne correspond pas à mon forfait; j'ai été facturé pour des options que je n'ai jamais souscrites; ma facture a augmenté sans explication ce mois-ci.
+Solution : Après vérification, un ajustement a été appliqué. Un avoir correspondant à la différence sera visible sur la prochaine facture.",erreur_montant
+KB005,Problème de connexion VPN : que faire ?,"Symptômes fréquents : je n'arrive pas à me connecter au VPN depuis chez moi; le VPN se déconnecte toutes les dix minutes; le client VPN affiche une erreur d'authentification.
+Solution : Réinstallez le profil VPN depuis le portail interne puis redémarrez le client. Si l'erreur persiste, vérifiez que votre certificat utilisateur n'a pas expiré.",vpn_connexion
+KB006,Wi-Fi lent : que faire ?,"Symptômes fréquents : le wifi du bureau est extrêmement lent depuis ce matin; le réseau sans fil du 3e étage coupe sans arrêt; débit wifi très faible en salle de réunion.
+Solution : Un point d'accès défaillant a été identifié et redémarré. Si la lenteur persiste, connectez-vous au réseau 5 GHz « CORP-5G ».",wifi_lent
+KB007,Coupure Internet : que faire ?,"Symptômes fréquents : plus aucun accès internet sur tout le site de votre site; coupure totale du réseau dans notre agence; aucun poste n'accède à internet depuis une heure.
+Solution : Une coupure opérateur a été confirmée sur le site. Le lien de secours 4G a été activé et l'opérateur intervient dans les 4 heures.",coupure_internet
+KB009,Lecteur réseau inaccessible : que faire ?,"Symptômes fréquents : le lecteur réseau partagé n'apparaît plus dans mon explorateur; accès refusé au dossier partagé de l'équipe; impossible de mapper le lecteur réseau P:.
+Solution : Le lecteur réseau a été remappé via le script de connexion. Déconnectez-vous puis reconnectez-vous pour qu'il réapparaisse.",partage_reseau
+KB010,Mot de passe oublié : que faire ?,"Symptômes fréquents : j'ai oublié mon mot de passe et je ne peux plus me connecter; le lien de réinitialisation du mot de passe ne fonctionne pas; je ne reçois pas l'e-mail pour réinitialiser mon mot de passe.
+Solution : Utilisez la page de réinitialisation libre-service. Le lien est valable 30 minutes ; vérifiez vos courriers indésirables si l'e-mail n'arrive pas.",mot_de_passe_oublie
+KB011,Compte bloqué : que faire ?,"Symptômes fréquents : mon compte est verrouillé après plusieurs tentatives; compte bloqué, message « trop de tentatives de connexion »; je suis bloqué hors de ma session depuis ce matin.
+Solution : Le compte a été déverrouillé. Le verrouillage survient après 5 échecs ; pensez à mettre à jour le mot de passe enregistré sur votre téléphone.",compte_bloque
+KB013,Demande de droits : que faire ?,"Symptômes fréquents : j'ai besoin d'un accès au dossier du projet X; je n'ai pas les droits pour ouvrir l'application de reporting; demande d'accès administrateur sur mon poste.
+Solution : La demande d'accès a été transmise au responsable pour validation. Les droits sont appliqués dans l'heure suivant l'approbation.",droits_acces
+KB014,Création de compte : que faire ?,"Symptômes fréquents : merci de créer un compte pour un nouvel arrivant lundi; le compte de notre stagiaire n'est toujours pas créé; comment demander la création d'un compte prestataire ?.
+Solution : La création de compte passe par le formulaire d'arrivée RH. Le compte est actif sous 24 h et les identifiants sont remis au manager.",creation_compte
+KB015,Application qui plante : que faire ?,"Symptômes fréquents : l'application se ferme brutalement à l'ouverture; le logiciel de gestion plante dès que j'ouvre un dossier client; crash systématique de l'application après la dernière mise à jour.
+Solution : Un correctif est disponible dans la version 4.2.1. Mettez à jour l'application depuis le centre logiciel puis videz le cache local.",crash_application
+KB016,Erreur 500 : que faire ?,"Symptômes fréquents : erreur 500 en validant ma commande CMD-XXXXXX; le portail client affiche « erreur interne du serveur »; page blanche avec code 500 sur le module de paiement.
+Solution : L'erreur 500 provenait d'un service de paiement saturé. Le service a été redémarré ; réessayez votre opération.",erreur_500
+KB018,Synchronisation des données : que faire ?,"Symptômes fréquents : mes données ne se synchronisent plus entre le mobile et le web; les modifications faites hier ont disparu après synchronisation; synchronisation bloquée à 50 %.
+Solution : Forcez une synchronisation depuis Paramètres > Synchronisation > Tout resynchroniser. Les données du serveur font foi.",synchronisation
+KB019,Messagerie : que faire ?,"Symptômes fréquents : je ne reçois plus aucun e-mail depuis hier; Outlook reste bloqué sur « connexion en cours »; mes e-mails partent dans la boîte d'envoi sans être envoyés.
+Solution : La boîte aux lettres était saturée. L'archivage automatique a été activé ; redémarrez Outlook pour reprendre l'envoi et la réception.",messagerie
+KB020,Imprimante : que faire ?,"Symptômes fréquents : l'imprimante du 2e étage n'imprime plus; bourrage papier permanent sur l'imprimante couleur; mon poste ne trouve plus l'imprimante réseau.
+Solution : Le pilote d'impression a été réinstallé et la file d'attente purgée. Pour le toner, un technicien passera dans la journée.",imprimante
+KB021,Écran : que faire ?,"Symptômes fréquents : mon écran reste noir au démarrage; le second écran n'est plus détecté; l'écran de mon portable clignote.
+Solution : Vérifiez le câble et la station d'accueil. Si l'écran reste noir, un remplacement est planifié avec le support matériel.",ecran
+KB022,Poste lent : que faire ?,"Symptômes fréquents : mon ordinateur est très lent depuis une semaine; le PC met dix minutes à démarrer; mon portable chauffe et ralentit énormément.
+Solution : Un nettoyage du disque et une mise à jour du BIOS ont été planifiés. Si le poste a plus de 5 ans, son renouvellement est proposé.",ordinateur_lent
+KB023,Périphériques : que faire ?,"Symptômes fréquents : ma souris sans fil ne répond plus; plusieurs touches du clavier ne fonctionnent pas; le casque USB n'est pas reconnu.
+Solution : Un périphérique de remplacement est disponible à l'accueil informatique sur présentation de votre badge.",clavier_souris
+KB024,Batterie : que faire ?,"Symptômes fréquents : la batterie de mon portable ne tient plus que 30 minutes; mon ordinateur ne charge plus; la batterie gonfle et le clavier se soulève.
+Solution : Arrêtez d'utiliser l'appareil si la batterie gonfle. Un remplacement de batterie est planifié en priorité par le support matériel.",batterie

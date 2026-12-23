@@ -1,0 +1,5 @@
+id,subject,text,created_at,source,status
+DEMO-CLAIR,Double prélèvement,"Bonjour, j'ai été prélevé deux fois pour mon abonnement ce mois-ci, facture F-48213. Merci de me rembourser rapidement. Cordialement.",2026-12-01 09:00:00,demo,ouvert
+DEMO-AMBIGU,Plusieurs soucis,"Bonjour, mon mot de passe ne marche plus, l'imprimante est en panne et j'ai été facturé deux fois. Merci.",2026-12-01 09:00:00,demo,ouvert
+DEMO-FRUSTRE,Compte bloqué,"Troisième relance, personne ne me répond, je suis à bout. Mon compte est bloqué après plusieurs tentatives. C'est critique, toute l'équipe est à l'arrêt !",2026-12-01 09:00:00,demo,ouvert
+DEMO-FAQ-MFA,Double authentification,"Bonjour, j'ai changé de téléphone et je ne reçois plus le code de double authentification. Comment faire ?",2026-12-01 09:00:00,demo,ouvert

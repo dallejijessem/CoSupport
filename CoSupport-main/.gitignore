@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Artefacts lourds (regénérables par make data / make train / make index)
+models/classifier/
+models/index/
+models/hf_cache/
+models/qlora/
+models/*.gguf
+models/*.npz
+models/qlora_adapter/
+reports/jobs.jsonl
+data/processed/
+reports/drift/*.html
+airflow/logs/
+*.log
+
+# Données générées avec graine fixe : régénérables, mais on versionne le jeu de démo pour ENV-01
+# (data/raw et data/demo restent versionnés, ils font quelques Mo)
+
+# Environnement local
+.env
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

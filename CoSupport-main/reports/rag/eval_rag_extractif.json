@@ -1,0 +1,722 @@
+{
+  "date": "2026-12-16T02:21:03",
+  "n": 30,
+  "top_k": 4,
+  "index": {
+    "n_tickets": 6000,
+    "n_faq": 21,
+    "n_faq_valide": 0,
+    "built_at": "2026-12-16T00:59:12",
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "tickets_source": "db",
+    "faq_source": "db"
+  },
+  "llm_requested": false,
+  "models": [
+    "repli-extractif"
+  ],
+  "retrieval": {
+    "hit_at_k": 1.0,
+    "mrr": 0.9833,
+    "share_with_faq": 0.9667
+  },
+  "generation": {
+    "grounding_mean": 1.0,
+    "ungrounded_rate": 0.0,
+    "grounding_threshold": 0.55,
+    "ungrounded_threshold": 0.5,
+    "latency_ms_mean": 0.0,
+    "latency_ms_p95": 0.0,
+    "tokens_in_mean": 228.3,
+    "tokens_out_mean": 24.8,
+    "cost_eur_mean": 4.91e-05
+  },
+  "adoption": {
+    "n": 0,
+    "telle_quelle": 0.0,
+    "modifiee": 0.0,
+    "rejetee": 0.0,
+    "source": "db"
+  },
+  "hit_by_topic": {
+    "batterie": 1.0,
+    "clavier_souris": 1.0,
+    "coupure_internet": 1.0,
+    "creation_compte": 1.0,
+    "double_prelevement": 1.0,
+    "ecran": 1.0,
+    "erreur_500": 1.0,
+    "facture_introuvable": 1.0,
+    "imprimante": 1.0,
+    "messagerie": 1.0,
+    "ordinateur_lent": 1.0,
+    "partage_reseau": 1.0,
+    "synchronisation": 1.0,
+    "vpn_connexion": 1.0
+  },
+  "wall_time_s": 19.9,
+  "examples": [
+    {
+      "ticket_id": "H05763",
+      "topic": "clavier_souris",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 209,
+      "tokens_out": 19,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nUn périphérique de remplacement est disponible à l'accueil informatique sur présentation de votre badge. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H04815",
+        "H05426",
+        "H05288",
+        "KB023"
+      ]
+    },
+    {
+      "ticket_id": "H00902",
+      "topic": "synchronisation",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 231,
+      "tokens_out": 21,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nForcez une synchronisation depuis Paramètres > Synchronisation > Tout resynchroniser. Les données du serveur font foi. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H00012",
+        "H03469",
+        "H01438",
+        "KB018"
+      ]
+    },
+    {
+      "ticket_id": "H01739",
+      "topic": "batterie",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 232,
+      "tokens_out": 24,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nArrêtez d'utiliser l'appareil si la batterie gonfle. Un remplacement de batterie est planifié en priorité par le support matériel. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H03239",
+        "H02213",
+        "H03413",
+        "KB024"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "ticket_id": "H05763",
+      "topic": "clavier_souris",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 209,
+      "tokens_out": 19,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nUn périphérique de remplacement est disponible à l'accueil informatique sur présentation de votre badge. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H04815",
+        "H05426",
+        "H05288",
+        "KB023"
+      ]
+    },
+    {
+      "ticket_id": "H00902",
+      "topic": "synchronisation",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 231,
+      "tokens_out": 21,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nForcez une synchronisation depuis Paramètres > Synchronisation > Tout resynchroniser. Les données du serveur font foi. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H00012",
+        "H03469",
+        "H01438",
+        "KB018"
+      ]
+    },
+    {
+      "ticket_id": "H01739",
+      "topic": "batterie",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 232,
+      "tokens_out": 24,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nArrêtez d'utiliser l'appareil si la batterie gonfle. Un remplacement de batterie est planifié en priorité par le support matériel. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H03239",
+        "H02213",
+        "H03413",
+        "KB024"
+      ]
+    },
+    {
+      "ticket_id": "H05524",
+      "topic": "messagerie",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 236,
+      "tokens_out": 25,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nLa boîte aux lettres était saturée. L'archivage automatique a été activé ; redémarrez Outlook pour reprendre l'envoi et la réception. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H03015",
+        "H02999",
+        "H02275",
+        "KB019"
+      ]
+    },
+    {
+      "ticket_id": "H02623",
+      "topic": "erreur_500",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 230,
+      "tokens_out": 22,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nL'erreur 500 provenait d'un service de paiement saturé. Le service a été redémarré ; réessayez votre opération. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H04451",
+        "H00369",
+        "H00247",
+        "KB016"
+      ]
+    },
+    {
+      "ticket_id": "H01696",
+      "topic": "partage_reseau",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 219,
+      "tokens_out": 22,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nLe lecteur réseau a été remappé via le script de connexion. Déconnectez-vous puis reconnectez-vous pour qu'il réapparaisse. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H02834",
+        "H02676",
+        "H00415",
+        "KB009"
+      ]
+    },
+    {
+      "ticket_id": "H04726",
+      "topic": "ordinateur_lent",
+      "hit": 1,
+      "rr": 0.5,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 235,
+      "tokens_out": 25,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nLa boîte aux lettres était saturée. L'archivage automatique a été activé ; redémarrez Outlook pour reprendre l'envoi et la réception. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H03761",
+        "H01143",
+        "H00407",
+        "KB022"
+      ]
+    },
+    {
+      "ticket_id": "H05079",
+      "topic": "ecran",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 231,
+      "tokens_out": 24,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nVérifiez le câble et la station d'accueil. Si l'écran reste noir, un remplacement est planifié avec le support matériel. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H02020",
+        "H03737",
+        "H00027",
+        "KB011"
+      ]
+    },
+    {
+      "ticket_id": "H01926",
+      "topic": "erreur_500",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 228,
+      "tokens_out": 22,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nL'erreur 500 provenait d'un service de paiement saturé. Le service a été redémarré ; réessayez votre opération. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H01261",
+        "H00369",
+        "H03496",
+        "KB016"
+      ]
+    },
+    {
+      "ticket_id": "H03905",
+      "topic": "double_prelevement",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 256,
+      "tokens_out": 34,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nLe double prélèvement sur la facture concernée a été confirmé. Un remboursement du second débit a été lancé, il apparaîtra sous 5 à 7 jours ouvrés sur votre compte. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H00688",
+        "H00814",
+        "H01670",
+        "KB000"
+      ]
+    },
+    {
+      "ticket_id": "H03648",
+      "topic": "ordinateur_lent",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 236,
+      "tokens_out": 31,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nUn nettoyage du disque et une mise à jour du BIOS ont été planifiés. Si le poste a plus de 5 ans, son renouvellement est proposé. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H00162",
+        "H05174",
+        "H02339",
+        "KB022"
+      ]
+    },
+    {
+      "ticket_id": "H05568",
+      "topic": "vpn_connexion",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 235,
+      "tokens_out": 28,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nRéinstallez le profil VPN depuis le portail interne puis redémarrez le client. Si l'erreur persiste, vérifiez que votre certificat utilisateur n'a pas expiré. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H05913",
+        "KB005",
+        "H04907",
+        "H03357"
+      ]
+    },
+    {
+      "ticket_id": "H01862",
+      "topic": "creation_compte",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 253,
+      "tokens_out": 29,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nLa création de compte passe par le formulaire d'arrivée RH. Le compte est actif sous 24 h et les identifiants sont remis au manager. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H01309",
+        "H00997",
+        "H01986",
+        "KB014"
+      ]
+    },
+    {
+      "ticket_id": "H01242",
+      "topic": "coupure_internet",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 224,
+      "tokens_out": 29,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nUne coupure opérateur a été confirmée sur le site. Le lien de secours 4G a été activé et l'opérateur intervient dans les 4 heures. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H03751",
+        "H02811",
+        "H04360",
+        "KB007"
+      ]
+    },
+    {
+      "ticket_id": "H01855",
+      "topic": "ecran",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 0,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 175,
+      "tokens_out": 24,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nVérifiez le câble et la station d'accueil. Si l'écran reste noir, un remplacement est planifié avec le support matériel. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H02979",
+        "H00133",
+        "H03723",
+        "H00037"
+      ]
+    },
+    {
+      "ticket_id": "H04800",
+      "topic": "erreur_500",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 220,
+      "tokens_out": 22,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nL'erreur 500 provenait d'un service de paiement saturé. Le service a été redémarré ; réessayez votre opération. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H03065",
+        "H00369",
+        "H00247",
+        "KB016"
+      ]
+    },
+    {
+      "ticket_id": "H01701",
+      "topic": "facture_introuvable",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 250,
+      "tokens_out": 32,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nLes factures sont disponibles dans Espace client > Facturation > Historique. Si une facture manque, elle peut être renvoyée par e-mail depuis le bouton « Renvoyer ». [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H03186",
+        "H05005",
+        "H01251",
+        "KB001"
+      ]
+    },
+    {
+      "ticket_id": "H03314",
+      "topic": "batterie",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 239,
+      "tokens_out": 24,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nArrêtez d'utiliser l'appareil si la batterie gonfle. Un remplacement de batterie est planifié en priorité par le support matériel. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H03151",
+        "KB024",
+        "H03580",
+        "H03413"
+      ]
+    },
+    {
+      "ticket_id": "H05548",
+      "topic": "synchronisation",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 225,
+      "tokens_out": 21,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nForcez une synchronisation depuis Paramètres > Synchronisation > Tout resynchroniser. Les données du serveur font foi. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H05335",
+        "H01473",
+        "H04774",
+        "KB018"
+      ]
+    },
+    {
+      "ticket_id": "H02916",
+      "topic": "clavier_souris",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 198,
+      "tokens_out": 19,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nUn périphérique de remplacement est disponible à l'accueil informatique sur présentation de votre badge. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H03646",
+        "H03351",
+        "H00167",
+        "KB023"
+      ]
+    },
+    {
+      "ticket_id": "H02482",
+      "topic": "erreur_500",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 229,
+      "tokens_out": 22,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nL'erreur 500 provenait d'un service de paiement saturé. Le service a été redémarré ; réessayez votre opération. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H03879",
+        "H03496",
+        "H04310",
+        "KB016"
+      ]
+    },
+    {
+      "ticket_id": "H02823",
+      "topic": "imprimante",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 225,
+      "tokens_out": 25,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nLe pilote d'impression a été réinstallé et la file d'attente purgée. Pour le toner, un technicien passera dans la journée. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H04219",
+        "KB020",
+        "H02084",
+        "H01425"
+      ]
+    },
+    {
+      "ticket_id": "H00254",
+      "topic": "ecran",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 231,
+      "tokens_out": 24,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nVérifiez le câble et la station d'accueil. Si l'écran reste noir, un remplacement est planifié avec le support matériel. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H03358",
+        "KB021",
+        "H01500",
+        "H05605"
+      ]
+    },
+    {
+      "ticket_id": "H00988",
+      "topic": "imprimante",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 220,
+      "tokens_out": 25,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nLe pilote d'impression a été réinstallé et la file d'attente purgée. Pour le toner, un technicien passera dans la journée. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H00824",
+        "KB020",
+        "H02084",
+        "H01425"
+      ]
+    },
+    {
+      "ticket_id": "H00199",
+      "topic": "erreur_500",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 228,
+      "tokens_out": 22,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nL'erreur 500 provenait d'un service de paiement saturé. Le service a été redémarré ; réessayez votre opération. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H02160",
+        "H04310",
+        "KB016",
+        "H02027"
+      ]
+    },
+    {
+      "ticket_id": "H04654",
+      "topic": "batterie",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 222,
+      "tokens_out": 24,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nArrêtez d'utiliser l'appareil si la batterie gonfle. Un remplacement de batterie est planifié en priorité par le support matériel. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H04043",
+        "H03413",
+        "H02213",
+        "KB024"
+      ]
+    },
+    {
+      "ticket_id": "H04201",
+      "topic": "creation_compte",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 247,
+      "tokens_out": 29,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nLa création de compte passe par le formulaire d'arrivée RH. Le compte est actif sous 24 h et les identifiants sont remis au manager. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H04407",
+        "H00997",
+        "KB014",
+        "H02684"
+      ]
+    },
+    {
+      "ticket_id": "H03119",
+      "topic": "coupure_internet",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 234,
+      "tokens_out": 29,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nUne coupure opérateur a été confirmée sur le site. Le lien de secours 4G a été activé et l'opérateur intervient dans les 4 heures. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H02444",
+        "H00122",
+        "H01673",
+        "KB007"
+      ]
+    },
+    {
+      "ticket_id": "H02668",
+      "topic": "imprimante",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 227,
+      "tokens_out": 25,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nLe pilote d'impression a été réinstallé et la file d'attente purgée. Pour le toner, un technicien passera dans la journée. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H03337",
+        "KB020",
+        "H02084",
+        "H01425"
+      ]
+    },
+    {
+      "ticket_id": "H03703",
+      "topic": "synchronisation",
+      "hit": 1,
+      "rr": 1.0,
+      "n_faq_in_topk": 1,
+      "grounding": 1.0,
+      "grounded": true,
+      "latency_ms": 0.0,
+      "tokens_in": 223,
+      "tokens_out": 21,
+      "model": "repli-extractif",
+      "answer": "Bonjour,\n\nForcez une synchronisation depuis Paramètres > Synchronisation > Tout resynchroniser. Les données du serveur font foi. [1]\n\nCordialement,\nLe support",
+      "sources": [
+        "H04202",
+        "H03469",
+        "H01438",
+        "KB018"
+      ]
+    }
+  ]
+}

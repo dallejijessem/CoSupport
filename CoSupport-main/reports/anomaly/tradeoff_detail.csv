@@ -1,0 +1,81 @@
+flux,config,n_alertes,faux_positifs,vrais_positifs,delai_min,detail_fp,premier_signal,pic_cumul,pic_total,pct_volume_final,pic_fenetre,pic_fenetre_max,pct_debit_max,replay_s
+demo,volume z>=2.0,6,3,3,75.0,09:20 volume_categorie compte_acces (2.33); 09:35 volume_categorie applicatif (2.02); 15:40 volume_categorie compte_acces (2.14),volume_categorie,19.0,92.0,20.7,14.0,28.0,50.0,24.0
+demo,volume z>=2.5,3,1,2,80.0,15:45 volume_categorie compte_acces (2.54),volume_categorie,27.0,92.0,29.3,20.0,28.0,71.4,24.0
+demo,volume z>=3.0,2,0,2,80.0,,volume_categorie,27.0,92.0,29.3,20.0,28.0,71.4,24.0
+demo,volume z>=3.5,2,0,2,80.0,,volume_categorie,27.0,92.0,29.3,20.0,28.0,71.4,24.0
+demo,volume z>=4.0,2,0,2,80.0,,volume_categorie,27.0,92.0,29.3,20.0,28.0,71.4,24.0
+demo,volume z>=5.0,1,0,1,80.0,,volume_categorie,27.0,92.0,29.3,20.0,28.0,71.4,24.0
+demo,cluster mcs=4 nouv>=0.18,3,0,3,30.0,,cluster_emergent,4.0,92.0,4.3,4.0,28.0,14.3,24.0
+demo,cluster mcs=4 nouv>=0.2,3,0,3,30.0,,cluster_emergent,4.0,92.0,4.3,4.0,28.0,14.3,24.0
+demo,cluster mcs=4 nouv>=0.25,2,0,2,50.0,,cluster_emergent,7.0,92.0,7.6,6.0,28.0,21.4,24.0
+demo,cluster mcs=5 nouv>=0.2,3,0,3,30.0,,cluster_emergent,4.0,92.0,4.3,4.0,28.0,14.3,24.0
+demo,derive >=0.2,3,0,3,75.0,,derive_vocabulaire,19.0,92.0,20.7,14.0,28.0,50.0,24.0
+demo,derive >=0.25,3,0,3,75.0,,derive_vocabulaire,19.0,92.0,20.7,14.0,28.0,50.0,24.0
+demo,derive >=0.3,2,0,2,80.0,,derive_vocabulaire,27.0,92.0,29.3,20.0,28.0,71.4,24.0
+demo,derive >=0.4,2,0,2,85.0,,derive_vocabulaire,31.0,92.0,33.7,23.0,28.0,82.1,24.0
+demo,"combine z>=2.0 + cluster(4, 0.20) + derive>=0.3",11,3,8,30.0,09:20 volume_categorie compte_acces (2.33); 09:35 volume_categorie applicatif (2.02); 15:40 volume_categorie compte_acces (2.14),cluster_emergent,4.0,92.0,4.3,4.0,28.0,14.3,24.0
+demo,"combine z>=2.5 + cluster(4, 0.20) + derive>=0.3",8,1,7,30.0,15:45 volume_categorie compte_acces (2.54),cluster_emergent,4.0,92.0,4.3,4.0,28.0,14.3,24.0
+demo,"combine z>=3.0 + cluster(4, 0.20) + derive>=0.3",7,0,7,30.0,,cluster_emergent,4.0,92.0,4.3,4.0,28.0,14.3,24.0
+demo,"combine z>=3.5 + cluster(4, 0.20) + derive>=0.3",7,0,7,30.0,,cluster_emergent,4.0,92.0,4.3,4.0,28.0,14.3,24.0
+demo,"combine z>=4.0 + cluster(4, 0.20) + derive>=0.3",7,0,7,30.0,,cluster_emergent,4.0,92.0,4.3,4.0,28.0,14.3,24.0
+demo,"combine z>=5.0 + cluster(4, 0.20) + derive>=0.3",6,0,6,30.0,,cluster_emergent,4.0,92.0,4.3,4.0,28.0,14.3,24.0
+calme_graine_101,volume z>=2.0,1,1,0,,11:55 volume_categorie materiel (2.29),,,,,,,,19.0
+calme_graine_101,volume z>=2.5,0,0,0,,,,,,,,,,19.0
+calme_graine_101,volume z>=3.0,0,0,0,,,,,,,,,,19.0
+calme_graine_101,volume z>=3.5,0,0,0,,,,,,,,,,19.0
+calme_graine_101,volume z>=4.0,0,0,0,,,,,,,,,,19.0
+calme_graine_101,volume z>=5.0,0,0,0,,,,,,,,,,19.0
+calme_graine_101,cluster mcs=4 nouv>=0.18,0,0,0,,,,,,,,,,19.0
+calme_graine_101,cluster mcs=4 nouv>=0.2,0,0,0,,,,,,,,,,19.0
+calme_graine_101,cluster mcs=4 nouv>=0.25,0,0,0,,,,,,,,,,19.0
+calme_graine_101,cluster mcs=5 nouv>=0.2,0,0,0,,,,,,,,,,19.0
+calme_graine_101,derive >=0.2,1,1,0,,14:05 derive_vocabulaire facturation (0.20),,,,,,,,19.0
+calme_graine_101,derive >=0.25,0,0,0,,,,,,,,,,19.0
+calme_graine_101,derive >=0.3,0,0,0,,,,,,,,,,19.0
+calme_graine_101,derive >=0.4,0,0,0,,,,,,,,,,19.0
+calme_graine_101,"combine z>=2.0 + cluster(4, 0.20) + derive>=0.3",1,1,0,,11:55 volume_categorie materiel (2.29),,,,,,,,19.0
+calme_graine_101,"combine z>=2.5 + cluster(4, 0.20) + derive>=0.3",0,0,0,,,,,,,,,,19.0
+calme_graine_101,"combine z>=3.0 + cluster(4, 0.20) + derive>=0.3",0,0,0,,,,,,,,,,19.0
+calme_graine_101,"combine z>=3.5 + cluster(4, 0.20) + derive>=0.3",0,0,0,,,,,,,,,,19.0
+calme_graine_101,"combine z>=4.0 + cluster(4, 0.20) + derive>=0.3",0,0,0,,,,,,,,,,19.0
+calme_graine_101,"combine z>=5.0 + cluster(4, 0.20) + derive>=0.3",0,0,0,,,,,,,,,,19.0
+calme_graine_202,volume z>=2.0,3,3,0,,09:11 volume_categorie reseau (2.12); 10:06 volume_categorie facturation (2.11); 15:51 volume_categorie facturation (2.04),,,,,,,,16.6
+calme_graine_202,volume z>=2.5,0,0,0,,,,,,,,,,16.6
+calme_graine_202,volume z>=3.0,0,0,0,,,,,,,,,,16.6
+calme_graine_202,volume z>=3.5,0,0,0,,,,,,,,,,16.6
+calme_graine_202,volume z>=4.0,0,0,0,,,,,,,,,,16.6
+calme_graine_202,volume z>=5.0,0,0,0,,,,,,,,,,16.6
+calme_graine_202,cluster mcs=4 nouv>=0.18,0,0,0,,,,,,,,,,16.6
+calme_graine_202,cluster mcs=4 nouv>=0.2,0,0,0,,,,,,,,,,16.6
+calme_graine_202,cluster mcs=4 nouv>=0.25,0,0,0,,,,,,,,,,16.6
+calme_graine_202,cluster mcs=5 nouv>=0.2,0,0,0,,,,,,,,,,16.6
+calme_graine_202,derive >=0.2,2,2,0,,14:26 derive_vocabulaire facturation (0.20); 15:01 derive_vocabulaire applicatif (0.20),,,,,,,,16.6
+calme_graine_202,derive >=0.25,0,0,0,,,,,,,,,,16.6
+calme_graine_202,derive >=0.3,0,0,0,,,,,,,,,,16.6
+calme_graine_202,derive >=0.4,0,0,0,,,,,,,,,,16.6
+calme_graine_202,"combine z>=2.0 + cluster(4, 0.20) + derive>=0.3",3,3,0,,09:11 volume_categorie reseau (2.12); 10:06 volume_categorie facturation (2.11); 15:51 volume_categorie facturation (2.04),,,,,,,,16.6
+calme_graine_202,"combine z>=2.5 + cluster(4, 0.20) + derive>=0.3",0,0,0,,,,,,,,,,16.6
+calme_graine_202,"combine z>=3.0 + cluster(4, 0.20) + derive>=0.3",0,0,0,,,,,,,,,,16.6
+calme_graine_202,"combine z>=3.5 + cluster(4, 0.20) + derive>=0.3",0,0,0,,,,,,,,,,16.6
+calme_graine_202,"combine z>=4.0 + cluster(4, 0.20) + derive>=0.3",0,0,0,,,,,,,,,,16.6
+calme_graine_202,"combine z>=5.0 + cluster(4, 0.20) + derive>=0.3",0,0,0,,,,,,,,,,16.6
+pic_graine_303,volume z>=2.0,6,3,3,81.0,10:31 volume_categorie applicatif (2.56); 13:06 volume_categorie compte_acces (2.31); 13:46 volume_categorie facturation (2.57),volume_categorie,12.0,82.0,14.6,8.0,26.0,30.8,18.2
+pic_graine_303,volume z>=2.5,5,2,3,81.0,10:31 volume_categorie applicatif (2.56); 13:46 volume_categorie facturation (2.57),volume_categorie,12.0,82.0,14.6,8.0,26.0,30.8,18.2
+pic_graine_303,volume z>=3.0,3,1,2,86.0,14:01 volume_categorie facturation (3.05),volume_categorie,18.0,82.0,22.0,14.0,26.0,53.8,18.2
+pic_graine_303,volume z>=3.5,1,0,1,86.0,,volume_categorie,18.0,82.0,22.0,14.0,26.0,53.8,18.2
+pic_graine_303,volume z>=4.0,1,0,1,86.0,,volume_categorie,18.0,82.0,22.0,14.0,26.0,53.8,18.2
+pic_graine_303,volume z>=5.0,1,0,1,86.0,,volume_categorie,18.0,82.0,22.0,14.0,26.0,53.8,18.2
+pic_graine_303,cluster mcs=4 nouv>=0.18,2,0,2,66.0,,cluster_emergent,7.0,82.0,8.5,4.0,26.0,15.4,18.2
+pic_graine_303,cluster mcs=4 nouv>=0.2,2,0,2,66.0,,cluster_emergent,7.0,82.0,8.5,4.0,26.0,15.4,18.2
+pic_graine_303,cluster mcs=4 nouv>=0.25,2,0,2,66.0,,cluster_emergent,7.0,82.0,8.5,4.0,26.0,15.4,18.2
+pic_graine_303,cluster mcs=5 nouv>=0.2,2,0,2,66.0,,cluster_emergent,7.0,82.0,8.5,4.0,26.0,15.4,18.2
+pic_graine_303,derive >=0.2,4,1,3,81.0,08:21 derive_vocabulaire applicatif (0.20),derive_vocabulaire,12.0,82.0,14.6,8.0,26.0,30.8,18.2
+pic_graine_303,derive >=0.25,2,0,2,86.0,,derive_vocabulaire,18.0,82.0,22.0,14.0,26.0,53.8,18.2
+pic_graine_303,derive >=0.3,2,0,2,86.0,,derive_vocabulaire,18.0,82.0,22.0,14.0,26.0,53.8,18.2
+pic_graine_303,derive >=0.4,2,0,2,86.0,,derive_vocabulaire,18.0,82.0,22.0,14.0,26.0,53.8,18.2
+pic_graine_303,"combine z>=2.0 + cluster(4, 0.20) + derive>=0.3",10,3,7,66.0,10:31 volume_categorie applicatif (2.56); 13:06 volume_categorie compte_acces (2.31); 13:46 volume_categorie facturation (2.57),cluster_emergent,7.0,82.0,8.5,4.0,26.0,15.4,18.2
+pic_graine_303,"combine z>=2.5 + cluster(4, 0.20) + derive>=0.3",9,2,7,66.0,10:31 volume_categorie applicatif (2.56); 13:46 volume_categorie facturation (2.57),cluster_emergent,7.0,82.0,8.5,4.0,26.0,15.4,18.2
+pic_graine_303,"combine z>=3.0 + cluster(4, 0.20) + derive>=0.3",7,1,6,66.0,14:01 volume_categorie facturation (3.05),cluster_emergent,7.0,82.0,8.5,4.0,26.0,15.4,18.2
+pic_graine_303,"combine z>=3.5 + cluster(4, 0.20) + derive>=0.3",5,0,5,66.0,,cluster_emergent,7.0,82.0,8.5,4.0,26.0,15.4,18.2
+pic_graine_303,"combine z>=4.0 + cluster(4, 0.20) + derive>=0.3",5,0,5,66.0,,cluster_emergent,7.0,82.0,8.5,4.0,26.0,15.4,18.2
+pic_graine_303,"combine z>=5.0 + cluster(4, 0.20) + derive>=0.3",5,0,5,66.0,,cluster_emergent,7.0,82.0,8.5,4.0,26.0,15.4,18.2
